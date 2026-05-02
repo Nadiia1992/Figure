@@ -1,0 +1,18 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Circle\Circle.csproj" />
+    <ProjectReference Include="..\CollectionOfFigures\CollectionOfFigures.csproj" />
+    <ProjectReference Include="..\Rectangle\Rectangle.csproj" />
+    <ProjectReference Include="..\Shape_\Shape_.csproj" />
+    <ProjectReference Include="..\Triangle\Triangle.csproj" />
+  </ItemGroup>
+
+</Project>

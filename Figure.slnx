@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="ApplicationInterface/ApplicationInterface.csproj" />
+  <Project Path="Circle/Circle.csproj" />
+  <Project Path="CollectionOfFigures/CollectionOfFigures.csproj" />
+  <Project Path="Rectangle/Rectangle.csproj" />
+  <Project Path="Shape_/Shape_.csproj" Id="ca609412-928d-4f90-8204-f8bad0f3a32d" />
+  <Project Path="Triangle/Triangle.csproj" />
+</Solution>
